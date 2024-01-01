@@ -1,0 +1,5 @@
+# GWAS execution
+
+## Plink
+
+## BGENIE
